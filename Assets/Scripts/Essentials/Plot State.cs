@@ -1,3 +1,4 @@
+using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -5,14 +6,16 @@ public class PlotState : MonoBehaviour
 {
     public bool IsLocked;
 
-    [SerializeField] Sprite lockedImage;
-    [SerializeField] Sprite UnlockImage;
+    [SerializeField] private Sprite lockedImage;
+    [SerializeField] private Sprite unlockImage;
+    [SerializeField] private GameObject BuyMenu;
     private Image targetImage;
-    [SerializeField] private PlayerManager playerManager;
+    private PlayerManager playerManager;
 
     void Start()
     {
         targetImage = gameObject.GetComponent<Image>();
+        playerManager = GameObject.FindAnyObjectByType<PlayerManager>();
     }
     void Update()
     {
@@ -26,11 +29,18 @@ public class PlotState : MonoBehaviour
         }
         else
         {
-            targetImage.sprite = UnlockImage;
+            targetImage.sprite = unlockImage;
         }
     }
     public void BuyPlot()
     {
-        
+        IsLocked = false;
+    }
+    public void OpenMenuBuy()
+    {
+        if (IsLocked == true)
+        {
+            BuyMenu.SetActive(true);
+        }
     }
 }
