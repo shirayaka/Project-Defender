@@ -119,6 +119,139 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &64504991
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 64504992}
+  - component: {fileID: 64504995}
+  - component: {fileID: 64504994}
+  - component: {fileID: 64504993}
+  m_Layer: 5
+  m_Name: Exit
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &64504992
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 64504991}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1780892159}
+  m_Father: {fileID: 1982078512}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 546.2, y: 296.1}
+  m_SizeDelta: {x: 50, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &64504993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 64504991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 64504994}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1982078511}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &64504994
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 64504991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.8773585, g: 0.26900145, b: 0.26900145, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &64504995
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 64504991}
+  m_CullTransparentMesh: 1
 --- !u!1 &78796299
 GameObject:
   m_ObjectHideFlags: 0
@@ -214,6 +347,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 78796304}
+        m_TargetAssemblyTypeName: PlotState, Assembly-CSharp
+        m_MethodName: OpenMenuBuyTroops
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &78796302
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -266,8 +411,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   IsLocked: 0
   lockedImage: {fileID: -3519267993213486865, guid: fdcce424081e199428cf92dd4d152690, type: 3}
-  UnlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
+  unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
+  BuyTroopsMenu: {fileID: 1982078511}
+  buyTroopsBehaviour: {fileID: 0}
 --- !u!1 &79215074
 GameObject:
   m_ObjectHideFlags: 0
@@ -408,6 +555,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 99200342}
+        m_TargetAssemblyTypeName: PlotState, Assembly-CSharp
+        m_MethodName: OpenMenuBuyTroops
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &99200340
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -460,8 +619,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   IsLocked: 1
   lockedImage: {fileID: -3519267993213486865, guid: fdcce424081e199428cf92dd4d152690, type: 3}
-  UnlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
+  unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
+  BuyTroopsMenu: {fileID: 1982078511}
+  buyTroopsBehaviour: {fileID: 0}
 --- !u!1 &177905419
 GameObject:
   m_ObjectHideFlags: 0
@@ -474,6 +635,8 @@ GameObject:
   - component: {fileID: 177905422}
   - component: {fileID: 177905421}
   - component: {fileID: 177905423}
+  - component: {fileID: 177905425}
+  - component: {fileID: 177905424}
   m_Layer: 5
   m_Name: Armored Car Cards
   m_TagString: Untagged
@@ -583,6 +746,65 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &177905424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 177905419}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dffa01f2c49efe649983f079c465e2ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hoverAnim: {fileID: 1678441444}
+--- !u!61 &177905425
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 177905419}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.261673, y: -0.000045776367}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 240.71262, y: 394.6334}
+  m_EdgeRadius: 0
 --- !u!1 &178761319
 GameObject:
   m_ObjectHideFlags: 0
@@ -1077,6 +1299,51 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 344867072}
   m_CullTransparentMesh: 1
+--- !u!1 &359511013
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 359511014}
+  - component: {fileID: 359511015}
+  m_Layer: 0
+  m_Name: Buy Troops Behaviour
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &359511014
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 359511013}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 519130664}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &359511015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 359511013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 668b7946a44d68f44823ea868b4bc589, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  instantiatePosition: {fileID: 0}
 --- !u!1 &360901825
 GameObject:
   m_ObjectHideFlags: 0
@@ -1669,6 +1936,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1353872477}
+  - {fileID: 359511014}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &519420028
@@ -2183,6 +2451,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 668892658}
+        m_TargetAssemblyTypeName: PlotState, Assembly-CSharp
+        m_MethodName: OpenMenuBuyTroops
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &668892656
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2235,8 +2515,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   IsLocked: 0
   lockedImage: {fileID: -3519267993213486865, guid: fdcce424081e199428cf92dd4d152690, type: 3}
-  UnlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
+  unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
+  BuyTroopsMenu: {fileID: 1982078511}
+  buyTroopsBehaviour: {fileID: 0}
 --- !u!1 &741501529
 GameObject:
   m_ObjectHideFlags: 0
@@ -2572,6 +2854,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 808067541}
+        m_TargetAssemblyTypeName: PlotState, Assembly-CSharp
+        m_MethodName: OpenMenuBuyTroops
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &808067539
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2624,8 +2918,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   IsLocked: 0
   lockedImage: {fileID: -3519267993213486865, guid: fdcce424081e199428cf92dd4d152690, type: 3}
-  UnlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
+  unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
+  BuyTroopsMenu: {fileID: 1982078511}
+  buyTroopsBehaviour: {fileID: 0}
 --- !u!1 &826959809
 GameObject:
   m_ObjectHideFlags: 0
@@ -2721,6 +3017,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 826959814}
+        m_TargetAssemblyTypeName: PlotState, Assembly-CSharp
+        m_MethodName: OpenMenuBuyTroops
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &826959812
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2773,8 +3081,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   IsLocked: 1
   lockedImage: {fileID: -3519267993213486865, guid: fdcce424081e199428cf92dd4d152690, type: 3}
-  UnlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
+  unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
+  BuyTroopsMenu: {fileID: 1982078511}
+  buyTroopsBehaviour: {fileID: 0}
 --- !u!1 &852204262
 GameObject:
   m_ObjectHideFlags: 0
@@ -2870,6 +3180,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 852204267}
+        m_TargetAssemblyTypeName: PlotState, Assembly-CSharp
+        m_MethodName: OpenMenuBuyTroops
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &852204265
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2922,8 +3244,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   IsLocked: 1
   lockedImage: {fileID: -3519267993213486865, guid: fdcce424081e199428cf92dd4d152690, type: 3}
-  UnlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
+  unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
+  BuyTroopsMenu: {fileID: 1982078511}
+  buyTroopsBehaviour: {fileID: 0}
 --- !u!1 &994524051
 GameObject:
   m_ObjectHideFlags: 0
@@ -3057,6 +3381,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1101535530}
+        m_TargetAssemblyTypeName: PlotState, Assembly-CSharp
+        m_MethodName: OpenMenuBuyTroops
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1101535528
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3109,8 +3445,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   IsLocked: 1
   lockedImage: {fileID: -3519267993213486865, guid: fdcce424081e199428cf92dd4d152690, type: 3}
-  UnlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
+  unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
+  BuyTroopsMenu: {fileID: 1982078511}
+  buyTroopsBehaviour: {fileID: 0}
 --- !u!1 &1148918937
 GameObject:
   m_ObjectHideFlags: 0
@@ -3122,6 +3460,7 @@ GameObject:
   - component: {fileID: 1148918938}
   - component: {fileID: 1148918940}
   - component: {fileID: 1148918939}
+  - component: {fileID: 1148918941}
   m_Layer: 5
   m_Name: Buy Button
   m_TagString: Untagged
@@ -3187,6 +3526,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1148918937}
   m_CullTransparentMesh: 1
+--- !u!114 &1148918941
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1148918937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1148918939}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1167763208
 GameObject:
   m_ObjectHideFlags: 0
@@ -3199,6 +3582,7 @@ GameObject:
   - component: {fileID: 1167763211}
   - component: {fileID: 1167763210}
   - component: {fileID: 1167763212}
+  - component: {fileID: 1167763213}
   m_Layer: 5
   m_Name: Artillery Barrage Cards
   m_TagString: Untagged
@@ -3308,6 +3692,19 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1167763213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1167763208}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dffa01f2c49efe649983f079c465e2ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hoverAnim: {fileID: 198968399}
 --- !u!1 &1170366195
 GameObject:
   m_ObjectHideFlags: 0
@@ -3357,6 +3754,7 @@ GameObject:
   - component: {fileID: 1176432783}
   - component: {fileID: 1176432785}
   - component: {fileID: 1176432784}
+  - component: {fileID: 1176432786}
   m_Layer: 5
   m_Name: Buy Button
   m_TagString: Untagged
@@ -3422,6 +3820,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1176432782}
   m_CullTransparentMesh: 1
+--- !u!114 &1176432786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1176432782}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1176432784}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1241455730
 GameObject:
   m_ObjectHideFlags: 0
@@ -3871,6 +4313,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1348306710}
+        m_TargetAssemblyTypeName: PlotState, Assembly-CSharp
+        m_MethodName: OpenMenuBuyTroops
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1348306708
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3923,8 +4377,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   IsLocked: 1
   lockedImage: {fileID: -3519267993213486865, guid: fdcce424081e199428cf92dd4d152690, type: 3}
-  UnlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
+  unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
+  BuyTroopsMenu: {fileID: 1982078511}
+  buyTroopsBehaviour: {fileID: 0}
 --- !u!1 &1353872476
 GameObject:
   m_ObjectHideFlags: 0
@@ -3970,6 +4426,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   PlayerGold: 1000
+  PlotPrice: 500
+  priceGoldText: {fileID: 2056873922}
+  pricePlotText: {fileID: 1504938877}
 --- !u!1 &1393427958
 GameObject:
   m_ObjectHideFlags: 0
@@ -4065,6 +4524,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1393427963}
+        m_TargetAssemblyTypeName: PlotState, Assembly-CSharp
+        m_MethodName: OpenMenuBuyTroops
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1393427961
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4117,8 +4588,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   IsLocked: 1
   lockedImage: {fileID: -3519267993213486865, guid: fdcce424081e199428cf92dd4d152690, type: 3}
-  UnlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
+  unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
+  BuyTroopsMenu: {fileID: 1982078511}
+  buyTroopsBehaviour: {fileID: 0}
 --- !u!1 &1504938875
 GameObject:
   m_ObjectHideFlags: 0
@@ -4783,6 +5256,81 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1719793449}
   m_CullTransparentMesh: 1
+--- !u!1 &1780892158
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1780892159}
+  - component: {fileID: 1780892161}
+  - component: {fileID: 1780892160}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1780892159
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1780892158}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 64504992}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 20, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1780892160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1780892158}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -8542653549661865833, guid: 4c2f1b6800d3f7d4aa97e2163d13715a, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1780892161
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1780892158}
+  m_CullTransparentMesh: 1
 --- !u!1 &1794758418
 GameObject:
   m_ObjectHideFlags: 0
@@ -4794,6 +5342,7 @@ GameObject:
   - component: {fileID: 1794758419}
   - component: {fileID: 1794758421}
   - component: {fileID: 1794758420}
+  - component: {fileID: 1794758422}
   m_Layer: 5
   m_Name: Buy Button
   m_TagString: Untagged
@@ -4859,6 +5408,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1794758418}
   m_CullTransparentMesh: 1
+--- !u!114 &1794758422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1794758418}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1794758420}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1874151421
 GameObject:
   m_ObjectHideFlags: 0
@@ -5166,6 +5759,7 @@ RectTransform:
   - {fileID: 1601839041}
   - {fileID: 1170366196}
   - {fileID: 994524052}
+  - {fileID: 64504992}
   m_Father: {fileID: 183822306}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -5306,6 +5900,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 2028050621}
+        m_TargetAssemblyTypeName: PlotState, Assembly-CSharp
+        m_MethodName: OpenMenuBuyTroops
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2028050619
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5358,8 +5964,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   IsLocked: 1
   lockedImage: {fileID: -3519267993213486865, guid: fdcce424081e199428cf92dd4d152690, type: 3}
-  UnlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
+  unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
+  BuyTroopsMenu: {fileID: 1982078511}
+  buyTroopsBehaviour: {fileID: 0}
 --- !u!1 &2056873920
 GameObject:
   m_ObjectHideFlags: 0
@@ -5588,6 +6196,7 @@ GameObject:
   - component: {fileID: 2134778401}
   - component: {fileID: 2134778400}
   - component: {fileID: 2134778402}
+  - component: {fileID: 2134778403}
   m_Layer: 5
   m_Name: Tank Cards
   m_TagString: Untagged
@@ -5697,6 +6306,19 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &2134778403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2134778398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dffa01f2c49efe649983f079c465e2ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hoverAnim: {fileID: 1719793451}
 --- !u!1001 &1112643877563047057
 PrefabInstance:
   m_ObjectHideFlags: 0

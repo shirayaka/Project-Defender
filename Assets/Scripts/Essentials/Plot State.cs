@@ -5,17 +5,21 @@ using UnityEngine.UI;
 public class PlotState : MonoBehaviour
 {
     public bool IsLocked;
-
     [SerializeField] private Sprite lockedImage;
     [SerializeField] private Sprite unlockImage;
     [SerializeField] private GameObject BuyMenu;
+    [SerializeField] private GameObject BuyTroopsMenu;
     private Image targetImage;
     private PlayerManager playerManager;
+    [SerializeField] private BuyTroopsPosition buyTroopsPosition;
+    private Button buyButton;
 
     void Start()
     {
         targetImage = gameObject.GetComponent<Image>();
         playerManager = GameObject.FindAnyObjectByType<PlayerManager>();
+        buyTroopsPosition = GameObject.FindAnyObjectByType<BuyTroopsPosition>();
+        buyButton = BuyMenu.GetComponentInChildren<Button>();
     }
     void Update()
     {
@@ -34,13 +38,33 @@ public class PlotState : MonoBehaviour
     }
     public void BuyPlot()
     {
-        IsLocked = false;
+        if (playerManager.PlayerGold > playerManager.PlotPrice)
+        {
+            playerManager.PlayerGold -= playerManager.PlotPrice;
+            IsLocked = false;
+            BuyMenu.SetActive(false);
+            playerManager.PlotPrice = playerManager.PlotPrice +250;
+        }
+        else
+        {
+            Debug.Log("Gold tidak cukup");
+        }
     }
     public void OpenMenuBuy()
     {
         if (IsLocked == true)
         {
             BuyMenu.SetActive(true);
+            buyButton.onClick.RemoveAllListeners();
+            buyButton.onClick.AddListener(BuyPlot);
+        }
+    }
+    public void OpenMenuBuyTroops()
+    {
+        if (IsLocked == false)
+        {
+            BuyTroopsMenu.SetActive(true);
+            buyTroopsPosition.instantiatePosition = gameObject.transform;
         }
     }
 }
