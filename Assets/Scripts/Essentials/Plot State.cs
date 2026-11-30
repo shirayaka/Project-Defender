@@ -25,6 +25,7 @@ public class PlotState : MonoBehaviour
     void Update()
     {
         CheckPlotState();
+        ActiveState();
     }
     private void CheckPlotState()
     {
@@ -67,6 +68,17 @@ public class PlotState : MonoBehaviour
         {
             BuyTroopsMenu.SetActive(true);
             buyTroopsPosition.instantiatePosition = gameObject.transform;
+        }
+    }
+    public void ActiveState()
+    {
+        if (transform.childCount > 0)
+        {
+            gameObject.GetComponent<Image>().enabled = false;
+        }
+        else
+        {
+            gameObject.GetComponent<Image>().enabled = true;
         }
     }
 }

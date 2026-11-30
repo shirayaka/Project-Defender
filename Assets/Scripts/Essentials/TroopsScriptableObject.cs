@@ -5,9 +5,17 @@ public class TroopsScriptableObject : ScriptableObject
 {
     public GameObject prefabs;
     public int Damage;
-    public int Attspd;
-    public int Range;
+    public float Attspd;
+    public float attCooldown;
+    public float attackRange;
+    public float detectRange;
+    public float loseRange;
+    public float stopDistance;
     public int Health;
     public int Cost;
-    public int Mspeed;
+    public float Mspeed;
+    public float bodyTurnSpeed;
+    public float turretTurnSpeed;
+    public float spriteAngleOffset;
+    public float bulletSpeed;
 }

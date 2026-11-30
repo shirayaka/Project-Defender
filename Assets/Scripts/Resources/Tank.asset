@@ -13,9 +13,17 @@ MonoBehaviour:
   m_Name: Tank
   m_EditorClassIdentifier: 
   prefabs: {fileID: 2678155859316295345, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
-  Damage: 0
-  Attspd: 0
-  Range: 0
-  Health: 0
+  Damage: 240
+  Attspd: 1
+  attCooldown: 1
+  attackRange: 290
+  detectRange: 9999999
+  loseRange: 9999999
+  stopDistance: 290
+  Health: 3600
   Cost: 1500
-  Mspeed: 0
+  Mspeed: 50
+  bodyTurnSpeed: 75
+  turretTurnSpeed: 110
+  spriteAngleOffset: -90
+  bulletSpeed: 200

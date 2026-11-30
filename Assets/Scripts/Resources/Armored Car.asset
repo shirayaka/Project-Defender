@@ -13,9 +13,17 @@ MonoBehaviour:
   m_Name: Armored Car
   m_EditorClassIdentifier: 
   prefabs: {fileID: 7772576170088190542, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
-  Damage: 0
-  Attspd: 0
-  Range: 0
-  Health: 0
+  Damage: 25
+  Attspd: 1
+  attCooldown: 1
+  attackRange: 200
+  detectRange: 99999
+  loseRange: 99999
+  stopDistance: 200
+  Health: 1200
   Cost: 500
-  Mspeed: 0
+  Mspeed: 200
+  bodyTurnSpeed: 180
+  turretTurnSpeed: 240
+  spriteAngleOffset: -90
+  bulletSpeed: 250

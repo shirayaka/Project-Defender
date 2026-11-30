@@ -273,7 +273,7 @@ GameObject:
   - component: {fileID: 1766228400887243553}
   m_Layer: 5
   m_Name: Artillery Barrage
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

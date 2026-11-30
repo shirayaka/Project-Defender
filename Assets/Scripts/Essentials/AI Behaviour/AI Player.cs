@@ -1,0 +1,127 @@
+using Unity.VisualScripting;
+using UnityEngine;
+
+public class AIPlayer : MonoBehaviour
+{
+    enum State {Idle, Chase, Attack}
+    State state = State.Idle;
+
+    // REFERENCE
+    [SerializeField] private string targetTag;
+    [SerializeField] private TroopsScriptableObject troopsScriptableObject;
+    [SerializeField] private Transform turret;
+    [SerializeField] private Transform firePoint;
+    [SerializeField] private GameObject bulletPrefab;
+    public LayerMask targetMask;
+
+    Transform target;
+    float retargetTimer;
+    Rigidbody2D rb;
+    Transform player;
+    float nextFireTime;
+    float angleToTarget;
+    float dist;
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        player = GameObject.FindGameObjectWithTag(targetTag).transform;
+    }
+    void Update()
+    {
+            // Cari ulang target tiap 0.2 detik (tidak perlu tiap frame)
+        retargetTimer -= Time.deltaTime;
+        if (retargetTimer <= 0f)
+        {
+            float radius = (state == State.Idle) ? troopsScriptableObject.detectRange
+                                                : troopsScriptableObject.loseRange;
+            target = FindNearestTarget(radius);
+            retargetTimer = 0.2f;
+        }
+
+        // Tidak ada target (atau target sudah hancur) -> Idle
+        if (target == null)
+        {
+            state = State.Idle;
+            return;
+        }
+
+        Vector2 dir = target.position - transform.position;
+        dist = dir.magnitude;
+        angleToTarget = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg + troopsScriptableObject.spriteAngleOffset;
+
+        switch (state)
+        {
+            case State.Idle:
+                // target ketemu: kalau sudah dekat langsung Attack, kalau belum Chase
+                state = (dist <= troopsScriptableObject.stopDistance) ? State.Attack : State.Chase;
+                break;
+            case State.Chase:
+                if (dist <= troopsScriptableObject.stopDistance) state = State.Attack;
+                break;
+            case State.Attack:
+                if (dist > troopsScriptableObject.stopDistance + 1f) state = State.Chase;
+                break;
+        }
+
+        if (state != State.Idle)
+        {
+            Quaternion target = Quaternion.Euler(0, 0, angleToTarget);
+            turret.rotation = Quaternion.RotateTowards(turret.rotation, target, troopsScriptableObject.turretTurnSpeed * Time.deltaTime);
+        }
+
+        if (state == State.Attack && Time.time >= nextFireTime)
+        {
+            float diff = Mathf.Abs(Mathf.DeltaAngle(turret.eulerAngles.z, angleToTarget));
+            if (diff < 5f)
+            {
+                Shoot();
+                nextFireTime = Time.time + troopsScriptableObject.attCooldown;
+            }
+        }
+        Debug.Log(state + " | jarak: " + dist);
+    }
+
+    void FixedUpdate()
+    {
+        if (state == State.Chase)
+        {
+            // Putar body dulu menghadap target
+            float newAngle = Mathf.MoveTowardsAngle(rb.rotation, angleToTarget, troopsScriptableObject.bodyTurnSpeed * Time.fixedDeltaTime);
+            rb.MoveRotation(newAngle);
+
+            // Maju hanya kalau arah sudah cukup lurus
+            float diff = Mathf.Abs(Mathf.DeltaAngle(rb.rotation, angleToTarget));
+            rb.linearVelocity = (diff < 30f) ? (Vector2)transform.up * troopsScriptableObject.Mspeed : Vector2.zero;
+        }
+        else
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.angularVelocity = 0f;
+        }
+    }
+
+    void Shoot()
+    {
+        GameObject bullet = Instantiate(bulletPrefab, firePoint.position, firePoint.rotation, firePoint);
+        bullet.GetComponent<Rigidbody2D>().linearVelocity = firePoint.up * troopsScriptableObject.bulletSpeed;
+        Destroy(bullet, 3f);
+    }
+    Transform FindNearestTarget(float radius)
+    {
+        Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, radius, targetMask);
+        Transform nearest = null;
+        float best = float.MaxValue;
+
+        foreach (Collider2D h in hits)
+        {
+            float d = ((Vector2)h.transform.position - (Vector2)transform.position).sqrMagnitude;
+            if (d < best)
+            {
+                best = d;
+                nearest = h.transform;
+            }
+        }
+        return nearest;
+    }
+}

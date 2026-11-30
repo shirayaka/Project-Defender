@@ -13,9 +13,14 @@ MonoBehaviour:
   m_Name: Artillery Barrage
   m_EditorClassIdentifier: 
   prefabs: {fileID: 5034353243871118784, guid: f0a0662c7d4ddb245a366657e0656c75, type: 3}
-  Damage: 0
-  Attspd: 0
-  Range: 0
-  Health: 0
+  Damage: 500
+  Attspd: 1
+  attCooldown: 0
+  attackRange: 0
+  detectRange: 0
+  stopDistance: 0
+  Health: 15
   Cost: 3000
   Mspeed: 0
+  bodyTurnSpeed: 0
+  turretTurnSpeed: 0
