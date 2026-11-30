@@ -13,6 +13,9 @@ public class AIPlayer : MonoBehaviour
     [SerializeField] private Transform firePoint;
     [SerializeField] private GameObject bulletPrefab;
     public LayerMask targetMask;
+    public LayerMask allyMask;
+    [SerializeField] private float separationRadius = 2f;
+    [SerializeField] private float separationStrength = 2f;
 
     Transform target;
     float retargetTimer;
@@ -79,7 +82,7 @@ public class AIPlayer : MonoBehaviour
                 nextFireTime = Time.time + troopsScriptableObject.attCooldown;
             }
         }
-        Debug.Log(state + " | jarak: " + dist);
+        //Debug.Log(state + " | jarak: " + dist);
     }
 
     void FixedUpdate()
@@ -90,9 +93,18 @@ public class AIPlayer : MonoBehaviour
             float newAngle = Mathf.MoveTowardsAngle(rb.rotation, angleToTarget, troopsScriptableObject.bodyTurnSpeed * Time.fixedDeltaTime);
             rb.MoveRotation(newAngle);
 
-            // Maju hanya kalau arah sudah cukup lurus
             float diff = Mathf.Abs(Mathf.DeltaAngle(rb.rotation, angleToTarget));
-            rb.linearVelocity = (diff < 30f) ? (Vector2)transform.up * troopsScriptableObject.Mspeed : Vector2.zero;
+            Vector2 sep = Separation() * separationStrength;
+
+            // Maju hanya kalau arah sudah cukup lurus; separation selalu aktif
+            Vector2 forward = (diff < 30f) ? (Vector2)transform.up * troopsScriptableObject.Mspeed : Vector2.zero;
+            rb.linearVelocity = forward + sep;
+        }
+        else if (state == State.Attack)
+        {
+            // Saat menembak tetap menjauh kalau ada tank yang terlalu dekat
+            rb.linearVelocity = Separation() * separationStrength;
+            rb.angularVelocity = 0f;
         }
         else
         {
@@ -115,6 +127,7 @@ public class AIPlayer : MonoBehaviour
 
         foreach (Collider2D h in hits)
         {
+            if (h.attachedRigidbody == rb) continue;
             float d = ((Vector2)h.transform.position - (Vector2)transform.position).sqrMagnitude;
             if (d < best)
             {
@@ -123,5 +136,23 @@ public class AIPlayer : MonoBehaviour
             }
         }
         return nearest;
+    }
+
+    Vector2 Separation()
+    {
+        Vector2 push = Vector2.zero;
+        Collider2D[] nearby = Physics2D.OverlapCircleAll(transform.position, separationRadius, allyMask);
+
+        foreach (Collider2D c in nearby)
+        {
+            if (c.attachedRigidbody == rb) continue; // abaikan diri sendiri
+
+            Vector2 away = (Vector2)transform.position - (Vector2)c.transform.position;
+            float d = away.magnitude;
+            if (d > 0.01f) push += away.normalized / d; // makin dekat makin kuat
+            
+        }
+        Debug.Log(name + " ketemu " + nearby.Length + " collider, push = " + push);
+        return push;
     }
 }

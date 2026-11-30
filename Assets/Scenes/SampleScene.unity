@@ -6576,7 +6576,7 @@ GameObject:
   - component: {fileID: 8605775786054583172}
   m_Layer: 5
   m_Name: Armored Car
-  m_TagString: Player
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6658,7 +6658,7 @@ GameObject:
   - component: {fileID: 6861135286942286949}
   m_Layer: 5
   m_Name: Armored Car
-  m_TagString: Player
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6981,20 +6981,64 @@ PrefabInstance:
     m_TransformParent: {fileID: 795385647}
     m_Modifications:
     - target: {fileID: 89263876932429461, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: allyMask.m_Bits
+      value: 64
+      objectReference: {fileID: 0}
+    - target: {fileID: 89263876932429461, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
       propertyPath: targetMask.m_Bits
+      value: 128
+      objectReference: {fileID: 0}
+    - target: {fileID: 237702962516955190, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 900465893520740670, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1995215828643595427, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: allyMask.m_Bits
       value: 64
       objectReference: {fileID: 0}
     - target: {fileID: 1995215828643595427, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
       propertyPath: targetMask.m_Bits
-      value: 64
+      value: 128
+      objectReference: {fileID: 0}
+    - target: {fileID: 2178545589270348503, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2540480371676456603, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3522822422821145220, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 3819278574329122629, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
-      propertyPath: m_Name
-      value: Armored Car
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4144695181020993567, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4289007768160088211, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4357249190214978115, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: allyMask.m_Bits
+      value: 64
       objectReference: {fileID: 0}
     - target: {fileID: 4357249190214978115, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
       propertyPath: targetMask.m_Bits
-      value: 64
+      value: 128
+      objectReference: {fileID: 0}
+    - target: {fileID: 4431120458204142200, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 4612950620683032346, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
       propertyPath: m_Pivot.x
@@ -7076,13 +7120,45 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5686460629824469121, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5955811501368995860, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6581500035664935697, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6964891401076402320, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7210121459580967200, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7772576170088190542, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
       propertyPath: m_Name
       value: Armored Car Squad
       objectReference: {fileID: 0}
+    - target: {fileID: 8384369209711271804, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8395268245377158549, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 8590582173467198204, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
-      propertyPath: m_Name
-      value: Armored Car
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8669299519961176428, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7122,13 +7198,60 @@ GameObject:
   - component: {fileID: 2714945795150433557}
   - component: {fileID: 236404444369046122}
   - component: {fileID: 3299748455973752226}
-  m_Layer: 5
+  - component: {fileID: 4110132125061882044}
+  m_Layer: 7
   m_Name: Armored Car
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!61 &4110132125061882044
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4110132125061882043}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
 --- !u!224 &4527986686141342145
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7342,7 +7465,7 @@ GameObject:
   - component: {fileID: 2069443786076579913}
   m_Layer: 5
   m_Name: Armored Car
-  m_TagString: Player
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7719,7 +7842,8 @@ GameObject:
   - component: {fileID: 2801267117225197435}
   - component: {fileID: 8587327576704779243}
   - component: {fileID: 5139623241898246970}
-  m_Layer: 5
+  - component: {fileID: 8587327576704779244}
+  m_Layer: 7
   m_Name: Armored Car
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7734,6 +7858,52 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8105574563957048610}
   m_CullTransparentMesh: 1
+--- !u!61 &8587327576704779244
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8105574563957048610}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
 --- !u!224 &8605775786054583172
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7814,13 +7984,60 @@ GameObject:
   - component: {fileID: 7149855765585222870}
   - component: {fileID: 7513240445527436802}
   - component: {fileID: 7057831499439371657}
-  m_Layer: 5
+  - component: {fileID: 8885034674177684809}
+  m_Layer: 7
   m_Name: Armored Car
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!61 &8885034674177684809
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8885034674177684808}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
 --- !u!222 &9000149783516030335
 CanvasRenderer:
   m_ObjectHideFlags: 0
