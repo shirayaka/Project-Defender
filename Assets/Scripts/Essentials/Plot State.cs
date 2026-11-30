@@ -12,6 +12,7 @@ public class PlotState : MonoBehaviour
     private Image targetImage;
     private PlayerManager playerManager;
     [SerializeField] private BuyTroopsPosition buyTroopsPosition;
+    [SerializeField] private GameObject errorMessage;
     private Button buyButton;
 
     void Start()
@@ -47,6 +48,7 @@ public class PlotState : MonoBehaviour
         }
         else
         {
+            errorMessage.SetActive(true);
             Debug.Log("Gold tidak cukup");
         }
     }

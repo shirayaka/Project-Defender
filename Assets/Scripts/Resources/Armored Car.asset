@@ -17,5 +17,5 @@ MonoBehaviour:
   Attspd: 0
   Range: 0
   Health: 0
-  Cost: 0
+  Cost: 500
   Mspeed: 0
