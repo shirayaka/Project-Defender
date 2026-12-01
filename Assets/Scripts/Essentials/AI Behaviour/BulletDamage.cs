@@ -21,12 +21,18 @@ public class BulletDamage : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (!other.CompareTag(target)) return;
-        if (other.TryGetComponent<AIPlayer>(out var health))
+
+        var victim = other.GetComponentInParent<AIPlayer>();
+        if (victim != null)
         {
-            health.healthBar.value -= aiPlayer.troopsScriptableObject.Damage;
-            Debug.Log(other, health);
+            victim.healthBar.value -= aiPlayer.troopsScriptableObject.Damage;
+            Debug.Log($"HIT {victim.name}, slider sekarang: {victim.healthBar.value}", victim);
         }
-        Debug.Log("HIT!");
+        else
+        {
+            Debug.LogWarning($"AIPlayer tidak ditemukan di {other.name} maupun parent-nya", other);
+        }
+
         Destroy(gameObject);
     }
 }

@@ -1,3 +1,4 @@
+using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
@@ -19,6 +20,7 @@ public class AIPlayer : MonoBehaviour
     [SerializeField] private float separationRadius = 2f;
     [SerializeField] private float separationStrength = 2f;
     private Transform bulletContainer;
+    //private bool troopsState = true;
 
     Transform target;
     float retargetTimer;
@@ -80,12 +82,13 @@ public class AIPlayer : MonoBehaviour
         if (state == State.Attack && Time.time >= nextFireTime)
         {
             float diff = Mathf.Abs(Mathf.DeltaAngle(turret.eulerAngles.z, angleToTarget));
-            if (diff < 5f)
+            if (diff < 5f && healthBar.value > 0)
             {
                 Shoot(target);
                 nextFireTime = Time.time + troopsScriptableObject.attCooldown;
             }
         }
+        CheckDeathState();
     }
 
     void FixedUpdate()
@@ -158,5 +161,20 @@ public class AIPlayer : MonoBehaviour
         }
        // Debug.Log(name + " ketemu " + nearby.Length + " collider, push = " + push);
         return push;
+    }
+    public void CheckDeathState()
+    {
+        if (healthBar.value == 0)
+        {
+            StartCoroutine(Death());
+        }
+    }
+    IEnumerator Death()
+    {
+        turret.gameObject.SetActive(false);
+        gameObject.GetComponentInChildren<Collider2D>().enabled = false;
+        gameObject.GetComponent<AIPlayer>().enabled = false;
+        yield return new WaitForSeconds(2f);
+        
     }
 }
