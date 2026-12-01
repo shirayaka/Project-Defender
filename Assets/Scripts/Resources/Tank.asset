@@ -15,7 +15,7 @@ MonoBehaviour:
   prefabs: {fileID: 2678155859316295345, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
   Damage: 240
   Attspd: 1
-  attCooldown: 1
+  attCooldown: 3
   attackRange: 290
   detectRange: 9999999
   loseRange: 9999999
@@ -26,4 +26,4 @@ MonoBehaviour:
   bodyTurnSpeed: 75
   turretTurnSpeed: 110
   spriteAngleOffset: -90
-  bulletSpeed: 200
+  bulletSpeed: 400

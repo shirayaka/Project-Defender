@@ -1,5 +1,6 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class AIPlayer : MonoBehaviour
 {
@@ -7,8 +8,9 @@ public class AIPlayer : MonoBehaviour
     State state = State.Idle;
 
     // REFERENCE
-    [SerializeField] private string targetTag;
+    //[SerializeField] private string targetTag;
     [SerializeField] private TroopsScriptableObject troopsScriptableObject;
+    [SerializeField] private Slider healthBar;
     [SerializeField] private Transform turret;
     [SerializeField] private Transform firePoint;
     [SerializeField] private GameObject bulletPrefab;
@@ -20,7 +22,7 @@ public class AIPlayer : MonoBehaviour
     Transform target;
     float retargetTimer;
     Rigidbody2D rb;
-    Transform player;
+    //Transform player;
     float nextFireTime;
     float angleToTarget;
     float dist;
@@ -28,7 +30,7 @@ public class AIPlayer : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        player = GameObject.FindGameObjectWithTag(targetTag).transform;
+        //player = GameObject.FindGameObjectWithTag(targetTag).transform;
     }
     void Update()
     {
