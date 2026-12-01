@@ -9,15 +9,16 @@ public class AIPlayer : MonoBehaviour
 
     // REFERENCE
     //[SerializeField] private string targetTag;
-    [SerializeField] private TroopsScriptableObject troopsScriptableObject;
-    [SerializeField] private Slider healthBar;
+    public TroopsScriptableObject troopsScriptableObject;
+    public Slider healthBar;
     [SerializeField] private Transform turret;
     [SerializeField] private Transform firePoint;
-    [SerializeField] private GameObject bulletPrefab;
+    [SerializeField] private BulletDamage bulletPrefab;
     public LayerMask targetMask;
     public LayerMask allyMask;
     [SerializeField] private float separationRadius = 2f;
     [SerializeField] private float separationStrength = 2f;
+    private Transform bulletContainer;
 
     Transform target;
     float retargetTimer;
@@ -31,6 +32,7 @@ public class AIPlayer : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         //player = GameObject.FindGameObjectWithTag(targetTag).transform;
+        bulletContainer = GameObject.FindGameObjectWithTag("BulletContainer").transform;
     }
     void Update()
     {
@@ -80,11 +82,10 @@ public class AIPlayer : MonoBehaviour
             float diff = Mathf.Abs(Mathf.DeltaAngle(turret.eulerAngles.z, angleToTarget));
             if (diff < 5f)
             {
-                Shoot();
+                Shoot(target);
                 nextFireTime = Time.time + troopsScriptableObject.attCooldown;
             }
         }
-        //Debug.Log(state + " | jarak: " + dist);
     }
 
     void FixedUpdate()
@@ -115,11 +116,12 @@ public class AIPlayer : MonoBehaviour
         }
     }
 
-    void Shoot()
+    void Shoot(Transform t)
     {
-        GameObject bullet = Instantiate(bulletPrefab, firePoint.position, firePoint.rotation, firePoint);
-        bullet.GetComponent<Rigidbody2D>().linearVelocity = firePoint.up * troopsScriptableObject.bulletSpeed;
-        Destroy(bullet, 3f);
+        //Debug.Log("SHOOT ke " + t.name + " | jarak: " + Vector2.Distance(firePoint.position, t.position));
+        Vector2 d = t.position - firePoint.position;
+        BulletDamage b = Instantiate(bulletPrefab, firePoint.position, Quaternion.identity, bulletContainer);
+        b.Launch(d, troopsScriptableObject.bulletSpeed);
     }
     Transform FindNearestTarget(float radius)
     {
@@ -154,7 +156,7 @@ public class AIPlayer : MonoBehaviour
             if (d > 0.01f) push += away.normalized / d; // makin dekat makin kuat
             
         }
-        Debug.Log(name + " ketemu " + nearby.Length + " collider, push = " + push);
+       // Debug.Log(name + " ketemu " + nearby.Length + " collider, push = " + push);
         return push;
     }
 }
