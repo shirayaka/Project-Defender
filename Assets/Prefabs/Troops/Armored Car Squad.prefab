@@ -498,6 +498,7 @@ GameObject:
   - component: {fileID: 915655682362795733}
   - component: {fileID: 5336373713698934779}
   - component: {fileID: 1995215828643595427}
+  - component: {fileID: 8224773607120893027}
   m_Layer: 6
   m_Name: Armored Car
   m_TagString: Untagged
@@ -617,6 +618,18 @@ MonoBehaviour:
     m_Bits: 64
   separationRadius: 50
   separationStrength: 10000
+--- !u!114 &8224773607120893027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3819278574329122629}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc0c6c20ecb748041b7dfd4129cf52d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &4144695181020993567
 GameObject:
   m_ObjectHideFlags: 0
@@ -1882,6 +1895,7 @@ GameObject:
   - component: {fileID: 5587338368616100353}
   - component: {fileID: 5034490427021323596}
   - component: {fileID: 4357249190214978115}
+  - component: {fileID: 7544543296284305917}
   m_Layer: 6
   m_Name: Armored Car
   m_TagString: Untagged
@@ -2001,6 +2015,18 @@ MonoBehaviour:
     m_Bits: 64
   separationRadius: 50
   separationStrength: 10000
+--- !u!114 &7544543296284305917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8590582173467198204}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc0c6c20ecb748041b7dfd4129cf52d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &8669299519961176428
 GameObject:
   m_ObjectHideFlags: 0
@@ -2014,6 +2040,7 @@ GameObject:
   - component: {fileID: 4378545724199250446}
   - component: {fileID: 6476988250423839971}
   - component: {fileID: 89263876932429461}
+  - component: {fileID: 4774351669582190691}
   m_Layer: 6
   m_Name: Armored Car
   m_TagString: Untagged
@@ -2133,6 +2160,18 @@ MonoBehaviour:
     m_Bits: 64
   separationRadius: 50
   separationStrength: 10000
+--- !u!114 &4774351669582190691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8669299519961176428}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc0c6c20ecb748041b7dfd4129cf52d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &8991885879154997192
 GameObject:
   m_ObjectHideFlags: 0

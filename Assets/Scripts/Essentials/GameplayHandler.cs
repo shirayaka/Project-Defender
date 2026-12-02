@@ -6,6 +6,7 @@ public class GameplayHandler : MonoBehaviour
 {
     public List<GameObject> PlotList = new List<GameObject>();
     public List<AIPlayer> aIPlayers = new List<AIPlayer>();
+    public List<ResetPosition> resetPositions = new List<ResetPosition>();
     public List<GameObject> waveEnemies = new List<GameObject>();
 
     void Start()
@@ -19,6 +20,7 @@ public class GameplayHandler : MonoBehaviour
     {
         PlotList.Clear();
         aIPlayers.Clear();
+        resetPositions.Clear();
 
         GameObject[] plots = GameObject.FindGameObjectsWithTag("Plot");
         foreach (GameObject plot in plots)
@@ -30,6 +32,13 @@ public class GameplayHandler : MonoBehaviour
             {
                 if (!aIPlayers.Contains(ai))
                     aIPlayers.Add(ai);
+            }
+
+            ResetPosition[] rps = plot.GetComponentsInChildren<ResetPosition>(true);
+            foreach (ResetPosition rp in rps)
+            {
+                if (!resetPositions.Contains(rp))
+                    resetPositions.Add(rp);
             }
         }
     }
@@ -46,10 +55,10 @@ public class GameplayHandler : MonoBehaviour
     }
     public void DelteWave()
     {
-        foreach (AIPlayer ai in aIPlayers)
+        foreach (ResetPosition rp in resetPositions)
         {
-            if (ai != null)
-                ai.ResetPosition();
+            if (rp != null)
+                rp.ResetPositionTroops();
         }
         Destroy(waveEnemies[0]);
         waveEnemies.RemoveAt(0);

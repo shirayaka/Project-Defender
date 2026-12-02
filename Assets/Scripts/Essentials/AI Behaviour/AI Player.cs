@@ -20,7 +20,7 @@ public class AIPlayer : MonoBehaviour
     [SerializeField] private float separationRadius = 2f;
     [SerializeField] private float separationStrength = 2f;
     private Transform bulletContainer;
-    
+    //private Transform instantiatePosition;
     //private bool troopsState = true;
 
     Transform target;
@@ -35,6 +35,7 @@ public class AIPlayer : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         //player = GameObject.FindGameObjectWithTag(targetTag).transform;
+        //instantiatePosition = gameObject.transform;
         bulletContainer = GameObject.FindGameObjectWithTag("BulletContainer").transform;
     }
     void Update()
@@ -178,8 +179,8 @@ public class AIPlayer : MonoBehaviour
         yield return new WaitForSeconds(2f);
 
     }
-    public void ResetPosition()
+    /*public void ResetPosition()
     {
-        
-    }
+        transform.SetPositionAndRotation(instantiatePosition.position, instantiatePosition.rotation);
+    }*/
 }

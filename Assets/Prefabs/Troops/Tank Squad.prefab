@@ -956,6 +956,7 @@ GameObject:
   - component: {fileID: 3147694732692760549}
   - component: {fileID: 2362689530030134035}
   - component: {fileID: 6545361838545401177}
+  - component: {fileID: 4153655852899630551}
   - component: {fileID: 4606935906473205929}
   m_Layer: 6
   m_Name: Tank
@@ -1049,6 +1050,18 @@ MonoBehaviour:
     m_Bits: 64
   separationRadius: 60
   separationStrength: 10000
+--- !u!114 &4153655852899630551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5932698417044159076}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc0c6c20ecb748041b7dfd4129cf52d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!50 &4606935906473205929
 Rigidbody2D:
   serializedVersion: 5
@@ -1163,6 +1176,7 @@ GameObject:
   - component: {fileID: 6301665355406934627}
   - component: {fileID: 7700994871212036051}
   - component: {fileID: 6513293722473360191}
+  - component: {fileID: 5414001229313185826}
   - component: {fileID: 2661905144186758074}
   m_Layer: 6
   m_Name: Tank
@@ -1256,6 +1270,18 @@ MonoBehaviour:
     m_Bits: 64
   separationRadius: 60
   separationStrength: 10000
+--- !u!114 &5414001229313185826
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6770314886250832069}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc0c6c20ecb748041b7dfd4129cf52d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!50 &2661905144186758074
 Rigidbody2D:
   serializedVersion: 5
