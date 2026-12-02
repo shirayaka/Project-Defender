@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Enemy
   - BulletContainer
+  - Plot
   layers:
   - Default
   - TransparentFX

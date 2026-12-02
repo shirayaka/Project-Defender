@@ -20,6 +20,7 @@ public class AIPlayer : MonoBehaviour
     [SerializeField] private float separationRadius = 2f;
     [SerializeField] private float separationStrength = 2f;
     private Transform bulletContainer;
+    
     //private bool troopsState = true;
 
     Transform target;
@@ -175,6 +176,10 @@ public class AIPlayer : MonoBehaviour
         gameObject.GetComponentInChildren<Collider2D>().enabled = false;
         gameObject.GetComponent<AIPlayer>().enabled = false;
         yield return new WaitForSeconds(2f);
+
+    }
+    public void ResetPosition()
+    {
         
     }
 }
