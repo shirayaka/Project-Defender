@@ -17,7 +17,8 @@ public class GameplayHandler : MonoBehaviour
     [SerializeField] private PlayerManager playerManager;
     [SerializeField] private GameObject UIFailed;
     [SerializeField] private GameObject UISuccess;
-    [SerializeField] private Button buttonPlay;
+    [SerializeField] private GameObject uiCompleted;
+    public Button buttonPlay;
     private int currentGold = 0;
     private bool allTroopsOffTriggered = false;
 
@@ -31,7 +32,7 @@ public class GameplayHandler : MonoBehaviour
     }
     void Update()
     {
-        if (allTroopsOffTriggered) return;
+        /*if (allTroopsOffTriggered) return;
         // Troops Player Mati
         if (AreAllTroopsStateFalse())
         {
@@ -43,9 +44,69 @@ public class GameplayHandler : MonoBehaviour
         {
             allTroopsOffTriggered = true;
             OnAllEnemyOff();
+        }*/
+        
+        if (waveEnemies.Count == 0)
+        {
+            OnWaveCompleted();
+        }
+        
+        /*foreach (GameObject waveEnemy in waveEnemies)
+        {
+            if (waveEnemies.Count == 0 || waveEnemies[0] == null);
+            AIPlayer[] enemy = waveEnemies[0].GetComponentsInChildren<AIPlayer>(true);
+        }*/
+        CheckStateTroops(); //Sementara di taruh disini, niatnya kita akan menaruhnya di per hit namun waktu tidak cukup
+        CheckStateEnemies(); //Sementara di taruh disini, niatnya kita akan menaruhnya di per hit namun waktu tidak cukup
+    }
+    public void CheckStateTroops()
+    {
+        bool foundAny = false;
+
+        foreach (GameObject troops in PlotList)
+        {
+            if (troops == null) continue;
+
+            AIPlayer[] troopsAI = troops.GetComponentsInChildren<AIPlayer>(true);
+            foreach (AIPlayer ai in troopsAI)
+            {
+                foundAny = true;
+                if (ai.enabled || ai.troopsState)
+                {
+                    return;
+                }
+            }
+        }
+        if (foundAny)
+        {
+            allTroopsOffTriggered = true;
+            OnAllTroopsOff();
         }
     }
-    bool AreAllTroopsStateFalse()
+    public void CheckStateEnemies()
+    {
+        if (waveEnemies.Count == 0 || waveEnemies[0] == null || !waveEnemies[0].activeInHierarchy)
+            return;
+
+        bool foundAny = false;
+
+        AIPlayer[] enemyAI = waveEnemies[0].GetComponentsInChildren<AIPlayer>(true);
+        foreach (AIPlayer ai in enemyAI)
+        {
+            foundAny = true;
+            if (ai.enabled || ai.troopsState)
+            {
+                return;
+            }
+        }
+
+        if (foundAny)
+        {
+            allTroopsOffTriggered = true;
+            OnAllEnemyOff();
+        }
+    }
+    /*bool AreAllTroopsStateFalse()
     {
         bool foundAny = false;
 
@@ -83,7 +144,7 @@ public class GameplayHandler : MonoBehaviour
                 return false;
         }
         return foundAny;
-    }
+    }*/
 
     void OnAllTroopsOff()
     {
@@ -175,9 +236,11 @@ public class GameplayHandler : MonoBehaviour
         }
         OnWaveDone();
     }
+    
     public void RestartPhase()
     {
         allTroopsOffTriggered = false;
+        OnAllTroopsOff();
         foreach (ResetPosition rp in resetPositions)
         {
             if (rp != null)
@@ -200,5 +263,9 @@ public class GameplayHandler : MonoBehaviour
         {
             plot.GetComponent<Image>().enabled = true;
         }
+    }
+    public void OnWaveCompleted()
+    {
+        uiCompleted.SetActive(true);
     }
 }

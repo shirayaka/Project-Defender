@@ -2,15 +2,30 @@ using UnityEngine;
 
 public class KillingReward : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] private int reward;
+    private AIPlayer aIPlayer;
+    private PlayerManager playerManager;
+    private bool isRewardClaimed = false;
+    
+
     void Start()
     {
-        
+        playerManager = FindAnyObjectByType<PlayerManager>();
+        aIPlayer = gameObject.GetComponent<AIPlayer>();
     }
 
-    // Update is called once per frame
+
     void Update()
     {
-        
+        if (!aIPlayer.enabled && !isRewardClaimed && !aIPlayer.troopsState)
+        {
+            Debug.Log("Reward didapatkan");
+            isRewardClaimed = true;
+            GetReward();
+        }
+    }
+    public void GetReward()
+    {
+        playerManager.PlayerGold += reward;
     }
 }

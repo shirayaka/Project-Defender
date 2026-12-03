@@ -55,7 +55,7 @@ public class ResetPosition : MonoBehaviour
         if (bodyCollider != null) bodyCollider.enabled = true;
         //if (slider != null || gameObject.GetComponent<AIPlayer>() != null) slider.value = gameObject.GetComponent<AIPlayer>().healthBar.value;
         if (slider != null || gameObject.GetComponent<AIPlayer>() != null) slider.value = gameObject.GetComponent<AIPlayer>().troopsScriptableObject.Health;
-        if (gameObject.GetComponent<AIPlayer>() != null) gameObject.GetComponent<AIPlayer>().enabled = false;
+        if (gameObject.GetComponent<AIPlayer>() != null) gameObject.GetComponent<AIPlayer>().enabled = false; gameObject.gameObject.GetComponent<AIPlayer>().troopsState = true;
     }
     /*public void RestartPositionTroops()
     {

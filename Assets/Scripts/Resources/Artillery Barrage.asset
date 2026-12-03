@@ -22,7 +22,7 @@ MonoBehaviour:
   loseRange: 9999999
   stopDistance: 9999999
   Health: 1000
-  Cost: 3000
+  Cost: 2500
   Mspeed: 0
   bodyTurnSpeed: 0
   turretTurnSpeed: 55

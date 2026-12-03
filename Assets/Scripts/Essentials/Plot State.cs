@@ -15,6 +15,7 @@ public class PlotState : MonoBehaviour
     [SerializeField] private BuyTroopsPosition buyTroopsPosition;
     [SerializeField] private GameObject errorMessage;
     private Button buyButton;
+    
 
     void Start()
     {
@@ -22,6 +23,7 @@ public class PlotState : MonoBehaviour
         playerManager = GameObject.FindAnyObjectByType<PlayerManager>();
         buyTroopsPosition = GameObject.FindAnyObjectByType<BuyTroopsPosition>();
         buyButton = BuyMenu.GetComponentInChildren<Button>();
+        
     }
     void Update()
     {
@@ -46,7 +48,7 @@ public class PlotState : MonoBehaviour
             playerManager.PlayerGold -= playerManager.PlotPrice;
             IsLocked = false;
             BuyMenu.SetActive(false);
-            PlotImage.enabled = false;
+            PlotImage.enabled = true;
             playerManager.PlotPrice = playerManager.PlotPrice +250;
         }
         else
