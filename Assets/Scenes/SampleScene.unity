@@ -1869,11 +1869,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2437788638125951701, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2437788638125951701, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6565626823256583729, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_Pivot.x
@@ -1957,11 +1957,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8018533982526231652, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8018533982526231652, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8868,7 +8868,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 372caecc55feb974e80651cfca7cfca7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  PlayerGold: 1500
+  PlayerGold: 99999999
   PlotPrice: 500
   priceGoldText: {fileID: 2056873922}
   pricePlotText: {fileID: 1504938877}
@@ -10984,11 +10984,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2437788638125951701, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2437788638125951701, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6565626823256583729, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_Pivot.x
@@ -11072,11 +11072,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8018533982526231652, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8018533982526231652, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12297,6 +12297,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1380832683}
     m_Modifications:
+    - target: {fileID: 3001723171430757957, guid: 33b3efc8dfa0dd8419f121d9b5aeb902, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3001723171430757957, guid: 33b3efc8dfa0dd8419f121d9b5aeb902, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3499459396843847486, guid: 33b3efc8dfa0dd8419f121d9b5aeb902, type: 3}
+      propertyPath: target
+      value: Player
+      objectReference: {fileID: 0}
     - target: {fileID: 6828332132451789035, guid: 33b3efc8dfa0dd8419f121d9b5aeb902, type: 3}
       propertyPath: m_Name
       value: Artillery Barrage Enemy
@@ -13710,11 +13722,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2437788638125951701, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2437788638125951701, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6565626823256583729, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_Pivot.x
@@ -13798,11 +13810,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8018533982526231652, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8018533982526231652, guid: d818c3211d4e5eb41b29c2d7ddcab7af, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

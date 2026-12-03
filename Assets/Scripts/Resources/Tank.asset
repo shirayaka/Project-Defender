@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   prefabs: {fileID: 2678155859316295345, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
   MinDamage: 150
-  MaxDamage: 210
+  MaxDamage: 300
   Attspd: 1
   attCooldown: 3
   attackRange: 290
