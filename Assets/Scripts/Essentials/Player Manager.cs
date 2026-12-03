@@ -7,6 +7,7 @@ public class PlayerManager : MonoBehaviour
     public int PlotPrice = 500;
     [SerializeField] private TextMeshProUGUI priceGoldText;
     [SerializeField] private TextMeshProUGUI pricePlotText;
+    public GameObject SellMenuUI;
 
     void Update()
     {

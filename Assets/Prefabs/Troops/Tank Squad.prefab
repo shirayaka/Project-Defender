@@ -450,6 +450,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3353338548683685521}
+  - component: {fileID: 7748903722472666143}
+  - component: {fileID: 8916428555177340193}
+  - component: {fileID: 4523455044651195950}
+  - component: {fileID: 174560295398050656}
   m_Layer: 5
   m_Name: Tank Squad
   m_TagString: Untagged
@@ -478,6 +482,117 @@ RectTransform:
   m_AnchoredPosition: {x: -30.600002, y: 19.738598}
   m_SizeDelta: {x: 104.97828, y: 61.06076}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &7748903722472666143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2678155859316295345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0729d65c6ec42549bdd27e404eeda1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  SquadronList:
+  - {fileID: 6770314886250832069}
+  - {fileID: 5932698417044159076}
+  SquadButton: {fileID: 174560295398050656}
+  troopsScriptableObject: {fileID: 11400000, guid: 089d7040d429e81478cfc82972ed1e73, type: 2}
+--- !u!222 &8916428555177340193
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2678155859316295345}
+  m_CullTransparentMesh: 1
+--- !u!114 &4523455044651195950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2678155859316295345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &174560295398050656
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2678155859316295345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 4523455044651195950}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 7748903722472666143}
+        m_TargetAssemblyTypeName: SquadBehaviour, Assembly-CSharp
+        m_MethodName: OpenSaleMenu
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &2904653432770432480
 GameObject:
   m_ObjectHideFlags: 0
@@ -1050,6 +1165,7 @@ MonoBehaviour:
     m_Bits: 64
   separationRadius: 60
   separationStrength: 10000
+  troopsState: 1
 --- !u!114 &4153655852899630551
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1270,6 +1386,7 @@ MonoBehaviour:
     m_Bits: 64
   separationRadius: 60
   separationStrength: 10000
+  troopsState: 1
 --- !u!114 &5414001229313185826
 MonoBehaviour:
   m_ObjectHideFlags: 0
