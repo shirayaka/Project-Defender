@@ -13,14 +13,15 @@ MonoBehaviour:
   m_Name: Artillery Barrage
   m_EditorClassIdentifier: 
   prefabs: {fileID: 5034353243871118784, guid: f0a0662c7d4ddb245a366657e0656c75, type: 3}
-  Damage: 500
+  MinDamage: 350
+  MaxDamage: 550
   Attspd: 1
   attCooldown: 5
   attackRange: 9999999
   detectRange: 9999999
   loseRange: 9999999
   stopDistance: 9999999
-  Health: 15
+  Health: 1000
   Cost: 3000
   Mspeed: 0
   bodyTurnSpeed: 0

@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Armored Car
   m_EditorClassIdentifier: 
   prefabs: {fileID: 7772576170088190542, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
-  Damage: 25
+  MinDamage: 90
+  MaxDamage: 150
   Attspd: 1
   attCooldown: 2
   attackRange: 200

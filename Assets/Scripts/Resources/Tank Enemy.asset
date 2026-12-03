@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d7b70abeb9d973439ac9a8b87605acc, type: 3}
+  m_Name: Tank Enemy
+  m_EditorClassIdentifier: 
+  prefabs: {fileID: 2678155859316295345, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
+  MinDamage: 150
+  MaxDamage: 210
+  Attspd: 1
+  attCooldown: 3
+  attackRange: 290
+  detectRange: 9999999
+  loseRange: 9999999
+  stopDistance: 290
+  Health: 3600
+  Cost: 1500
+  Mspeed: 50
+  bodyTurnSpeed: 75
+  turretTurnSpeed: 110
+  spriteAngleOffset: -90
+  bulletSpeed: 400

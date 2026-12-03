@@ -4,7 +4,8 @@ using UnityEngine;
 public class TroopsScriptableObject : ScriptableObject
 {
     public GameObject prefabs;
-    public int Damage;
+    public int MinDamage;
+    public int MaxDamage;
     public float Attspd;
     public float attCooldown;
     public float attackRange;

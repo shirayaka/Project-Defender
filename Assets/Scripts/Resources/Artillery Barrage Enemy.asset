@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d7b70abeb9d973439ac9a8b87605acc, type: 3}
+  m_Name: Artillery Barrage Enemy
+  m_EditorClassIdentifier: 
+  prefabs: {fileID: 5034353243871118784, guid: f0a0662c7d4ddb245a366657e0656c75, type: 3}
+  MinDamage: 350
+  MaxDamage: 550
+  Attspd: 1
+  attCooldown: 5
+  attackRange: 9999999
+  detectRange: 9999999
+  loseRange: 9999999
+  stopDistance: 9999999
+  Health: 1000
+  Cost: 3000
+  Mspeed: 0
+  bodyTurnSpeed: 0
+  turretTurnSpeed: 55
+  spriteAngleOffset: -90
+  bulletSpeed: 400

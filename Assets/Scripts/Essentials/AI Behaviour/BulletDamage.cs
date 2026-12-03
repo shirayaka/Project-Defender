@@ -25,8 +25,9 @@ public class BulletDamage : MonoBehaviour
         var victim = other.GetComponentInParent<AIPlayer>();
         if (victim != null)
         {
-            victim.healthBar.value -= aiPlayer.troopsScriptableObject.Damage;
-            Debug.Log($"HIT {victim.name}, slider sekarang: {victim.healthBar.value}", victim);
+            float damage = Random.Range(aiPlayer.troopsScriptableObject.MinDamage, aiPlayer.troopsScriptableObject.MaxDamage);
+            //victim.healthBar.value -= aiPlayer.troopsScriptableObject.Damage;
+            victim.healthBar.value -= damage;
         }
         else
         {

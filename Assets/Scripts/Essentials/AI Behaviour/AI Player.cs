@@ -33,6 +33,8 @@ public class AIPlayer : MonoBehaviour
 
     void Start()
     {
+        healthBar.maxValue = troopsScriptableObject.Health;
+        healthBar.value = troopsScriptableObject.Health;
         rb = GetComponent<Rigidbody2D>();
         //player = GameObject.FindGameObjectWithTag(targetTag).transform;
         //instantiatePosition = gameObject.transform;
@@ -173,6 +175,10 @@ public class AIPlayer : MonoBehaviour
     }
     IEnumerator Death()
     {
+        state = State.Idle;
+        rb.linearVelocity = Vector2.zero;
+        rb.angularVelocity = 0f;
+        rb.bodyType = RigidbodyType2D.Static;
         turret.gameObject.SetActive(false);
         gameObject.GetComponentInChildren<Collider2D>().enabled = false;
         gameObject.GetComponent<AIPlayer>().enabled = false;

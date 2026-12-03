@@ -33,7 +33,7 @@ RectTransform:
   m_Father: {fileID: 2034494828126827445}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -312,6 +312,7 @@ GameObject:
   - component: {fileID: 6363412254350960390}
   - component: {fileID: 6511556431048922098}
   - component: {fileID: 2663078745872349005}
+  - component: {fileID: 2324015216079414367}
   m_Layer: 7
   m_Name: Armored Car
   m_TagString: Untagged
@@ -418,7 +419,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a902cb50765e4254bb219cd77f41c905, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  troopsScriptableObject: {fileID: 11400000, guid: 1e39f1237cb127a419a3bdf1d8320ab8, type: 2}
+  troopsScriptableObject: {fileID: 11400000, guid: f64ed1f4d4e5c744ebe51019f78fae43, type: 2}
   healthBar: {fileID: 4651558916448492188}
   turret: {fileID: 7028412378561290805}
   firePoint: {fileID: 5239667674510921234}
@@ -431,6 +432,18 @@ MonoBehaviour:
     m_Bits: 128
   separationRadius: 50
   separationStrength: 10000
+--- !u!114 &2324015216079414367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2356566412019424791}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc0c6c20ecb748041b7dfd4129cf52d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &2510086311510649309
 GameObject:
   m_ObjectHideFlags: 0
@@ -622,7 +635,7 @@ RectTransform:
   m_Father: {fileID: 6967299337669126016}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -841,6 +854,7 @@ GameObject:
   - component: {fileID: 5186736245004710984}
   - component: {fileID: 6309424700798974778}
   - component: {fileID: 4337318780660594633}
+  - component: {fileID: 2572756654235846609}
   m_Layer: 7
   m_Name: Armored Car
   m_TagString: Untagged
@@ -947,7 +961,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a902cb50765e4254bb219cd77f41c905, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  troopsScriptableObject: {fileID: 11400000, guid: 1e39f1237cb127a419a3bdf1d8320ab8, type: 2}
+  troopsScriptableObject: {fileID: 11400000, guid: f64ed1f4d4e5c744ebe51019f78fae43, type: 2}
   healthBar: {fileID: 1567701187022571830}
   turret: {fileID: 7658348739602570120}
   firePoint: {fileID: 2247800100600413181}
@@ -960,6 +974,18 @@ MonoBehaviour:
     m_Bits: 128
   separationRadius: 50
   separationStrength: 10000
+--- !u!114 &2572756654235846609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3355738985405050162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc0c6c20ecb748041b7dfd4129cf52d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &3381607373545879682
 GameObject:
   m_ObjectHideFlags: 0
@@ -1182,7 +1208,7 @@ RectTransform:
   m_Father: {fileID: 2051428806941822879}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -1593,6 +1619,7 @@ GameObject:
   - component: {fileID: 6299540924737499698}
   - component: {fileID: 2919922820433181315}
   - component: {fileID: 547626350331899808}
+  - component: {fileID: 951991575032470905}
   m_Layer: 7
   m_Name: Armored Car
   m_TagString: Untagged
@@ -1699,7 +1726,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a902cb50765e4254bb219cd77f41c905, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  troopsScriptableObject: {fileID: 11400000, guid: 1e39f1237cb127a419a3bdf1d8320ab8, type: 2}
+  troopsScriptableObject: {fileID: 11400000, guid: f64ed1f4d4e5c744ebe51019f78fae43, type: 2}
   healthBar: {fileID: 537283354564922199}
   turret: {fileID: 5809546841270652233}
   firePoint: {fileID: 3969467502863248158}
@@ -1712,6 +1739,18 @@ MonoBehaviour:
     m_Bits: 128
   separationRadius: 50
   separationStrength: 10000
+--- !u!114 &951991575032470905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5044490662968172804}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc0c6c20ecb748041b7dfd4129cf52d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &5243170930280070141
 GameObject:
   m_ObjectHideFlags: 0

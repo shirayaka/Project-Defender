@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d7b70abeb9d973439ac9a8b87605acc, type: 3}
+  m_Name: Armored Car Enemy
+  m_EditorClassIdentifier: 
+  prefabs: {fileID: 7772576170088190542, guid: 481e66ce08eb4ea438e325dd05b3c504, type: 3}
+  MinDamage: 80
+  MaxDamage: 130
+  Attspd: 1
+  attCooldown: 2
+  attackRange: 200
+  detectRange: 99999
+  loseRange: 99999
+  stopDistance: 200
+  Health: 1200
+  Cost: 500
+  Mspeed: 200
+  bodyTurnSpeed: 180
+  turretTurnSpeed: 240
+  spriteAngleOffset: -90
+  bulletSpeed: 500
