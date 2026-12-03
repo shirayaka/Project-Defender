@@ -17,6 +17,7 @@ public class GameplayHandler : MonoBehaviour
     [SerializeField] private PlayerManager playerManager;
     [SerializeField] private GameObject UIFailed;
     [SerializeField] private GameObject UISuccess;
+    [SerializeField] private Button buttonPlay;
     private int currentGold = 0;
     private bool allTroopsOffTriggered = false;
 
@@ -147,6 +148,7 @@ public class GameplayHandler : MonoBehaviour
                 ai.enabled = true;
             }
         }
+        OnWaveStart();
     }
     public void DeleteWave()
     {
@@ -171,6 +173,7 @@ public class GameplayHandler : MonoBehaviour
             if (squad != null)
                 squad.SquadCheck();
         }
+        OnWaveDone();
     }
     public void RestartPhase()
     {
@@ -181,6 +184,21 @@ public class GameplayHandler : MonoBehaviour
                 rp.ResetPositionTroops();
         }
         playerManager.PlayerGold = currentGold;
+        OnWaveDone();
     }
-    
+    public void OnWaveStart()
+    {
+        foreach (GameObject plot in PlotList)
+        {
+            plot.GetComponent<Image>().enabled = false;
+        }
+    }
+    public void OnWaveDone()
+    {
+        buttonPlay.gameObject.SetActive(true);
+        foreach (GameObject plot in PlotList)
+        {
+            plot.GetComponent<Image>().enabled = true;
+        }
+    }
 }

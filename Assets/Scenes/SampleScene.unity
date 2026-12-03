@@ -688,6 +688,7 @@ MonoBehaviour:
   unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
   BuyTroopsMenu: {fileID: 1982078511}
+  PlotImage: {fileID: 78796302}
   buyTroopsPosition: {fileID: 0}
   errorMessage: {fileID: 1570737119}
 --- !u!1 &79215074
@@ -897,6 +898,7 @@ MonoBehaviour:
   unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
   BuyTroopsMenu: {fileID: 1982078511}
+  PlotImage: {fileID: 99200340}
   buyTroopsPosition: {fileID: 0}
   errorMessage: {fileID: 1570737119}
 --- !u!1 &159117989
@@ -2533,7 +2535,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &473407967
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3825,6 +3827,7 @@ MonoBehaviour:
   unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
   BuyTroopsMenu: {fileID: 1982078511}
+  PlotImage: {fileID: 668892656}
   buyTroopsPosition: {fileID: 0}
   errorMessage: {fileID: 1570737119}
 --- !u!1 &692984673
@@ -4195,6 +4198,18 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 728655509}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &728655512
 MonoBehaviour:
@@ -4718,6 +4733,7 @@ MonoBehaviour:
   unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
   BuyTroopsMenu: {fileID: 1982078511}
+  PlotImage: {fileID: 808067539}
   buyTroopsPosition: {fileID: 0}
   errorMessage: {fileID: 1570737119}
 --- !u!1 &826959809
@@ -4882,6 +4898,7 @@ MonoBehaviour:
   unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
   BuyTroopsMenu: {fileID: 1982078511}
+  PlotImage: {fileID: 826959812}
   buyTroopsPosition: {fileID: 0}
   errorMessage: {fileID: 1570737119}
 --- !u!1 &852204262
@@ -5046,6 +5063,7 @@ MonoBehaviour:
   unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
   BuyTroopsMenu: {fileID: 1982078511}
+  PlotImage: {fileID: 852204265}
   buyTroopsPosition: {fileID: 0}
   errorMessage: {fileID: 1570737119}
 --- !u!1 &918887546
@@ -5482,6 +5500,7 @@ MonoBehaviour:
   unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
   BuyTroopsMenu: {fileID: 1982078511}
+  PlotImage: {fileID: 1101535528}
   buyTroopsPosition: {fileID: 0}
   errorMessage: {fileID: 1570737119}
 --- !u!1 &1148918937
@@ -6652,6 +6671,7 @@ MonoBehaviour:
   playerManager: {fileID: 1353872478}
   UIFailed: {fileID: 1042895109}
   UISuccess: {fileID: 776655149}
+  buttonPlay: {fileID: 0}
 --- !u!1 &1296382909
 GameObject:
   m_ObjectHideFlags: 0
@@ -7130,6 +7150,7 @@ MonoBehaviour:
   unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
   BuyTroopsMenu: {fileID: 1982078511}
+  PlotImage: {fileID: 1348306708}
   buyTroopsPosition: {fileID: 0}
   errorMessage: {fileID: 1570737119}
 --- !u!1 &1353872476
@@ -7343,6 +7364,7 @@ MonoBehaviour:
   unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
   BuyTroopsMenu: {fileID: 1982078511}
+  PlotImage: {fileID: 1393427961}
   buyTroopsPosition: {fileID: 0}
   errorMessage: {fileID: 1570737119}
 --- !u!1 &1466946936
@@ -9480,6 +9502,7 @@ MonoBehaviour:
   unlockImage: {fileID: 6891741100077766612, guid: fdcce424081e199428cf92dd4d152690, type: 3}
   BuyMenu: {fileID: 1671565437}
   BuyTroopsMenu: {fileID: 1982078511}
+  PlotImage: {fileID: 2028050619}
   buyTroopsPosition: {fileID: 0}
   errorMessage: {fileID: 1570737119}
 --- !u!1 &2035920341
@@ -10186,17 +10209,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3353338548683685521, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
   m_PrefabInstance: {fileID: 2915196719238368680}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2448150679735411204 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7748903722472666143, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
-  m_PrefabInstance: {fileID: 2915196719238368680}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a0729d65c6ec42549bdd27e404eeda1c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!224 &2714945795150433557
 RectTransform:
   m_ObjectHideFlags: 0
@@ -10243,34 +10255,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 795385647}
     m_Modifications:
-    - target: {fileID: 174560295398050656, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 174560295398050656, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 174560295398050656, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 2448150679735411204}
-    - target: {fileID: 174560295398050656, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 174560295398050656, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: OpenSaleMenu
-      objectReference: {fileID: 0}
-    - target: {fileID: 174560295398050656, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: SquadBehaviour, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 174560295398050656, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
     - target: {fileID: 1123769934091046490, guid: 2c39727fe1a0ec748851b887f2eec857, type: 3}
       propertyPath: m_AnchorMax.x
       value: 1

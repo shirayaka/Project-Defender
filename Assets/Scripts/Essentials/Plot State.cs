@@ -9,6 +9,7 @@ public class PlotState : MonoBehaviour
     [SerializeField] private Sprite unlockImage;
     [SerializeField] private GameObject BuyMenu;
     [SerializeField] private GameObject BuyTroopsMenu;
+    [SerializeField] private Image PlotImage;
     private Image targetImage;
     private PlayerManager playerManager;
     [SerializeField] private BuyTroopsPosition buyTroopsPosition;
@@ -25,7 +26,7 @@ public class PlotState : MonoBehaviour
     void Update()
     {
         CheckPlotState();
-        ActiveState();
+        //ActiveState();
     }
     private void CheckPlotState()
     {
@@ -45,6 +46,7 @@ public class PlotState : MonoBehaviour
             playerManager.PlayerGold -= playerManager.PlotPrice;
             IsLocked = false;
             BuyMenu.SetActive(false);
+            PlotImage.enabled = false;
             playerManager.PlotPrice = playerManager.PlotPrice +250;
         }
         else
@@ -55,11 +57,13 @@ public class PlotState : MonoBehaviour
     }
     public void OpenMenuBuy()
     {
+        //Image img = GetComponent<Image>();
         if (IsLocked == true)
         {
             BuyMenu.SetActive(true);
             buyButton.onClick.RemoveAllListeners();
             buyButton.onClick.AddListener(BuyPlot);
+            //buyButton.onClick.AddListener(() => img.enabled = false);
         }
     }
     public void OpenMenuBuyTroops()
@@ -70,7 +74,7 @@ public class PlotState : MonoBehaviour
             buyTroopsPosition.instantiatePosition = gameObject.transform;
         }
     }
-    public void ActiveState()
+    /*public void ActiveState()
     {
         if (transform.childCount > 0)
         {
@@ -80,5 +84,6 @@ public class PlotState : MonoBehaviour
         {
             gameObject.GetComponent<Image>().enabled = true;
         }
-    }
+    }*/
+    
 }
