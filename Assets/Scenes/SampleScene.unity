@@ -8868,7 +8868,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 372caecc55feb974e80651cfca7cfca7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  PlayerGold: 99999999
+  PlayerGold: 1500
   PlotPrice: 500
   priceGoldText: {fileID: 2056873922}
   pricePlotText: {fileID: 1504938877}
