@@ -1591,6 +1591,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4612950620683032346}
+  - component: {fileID: 4070963399651473811}
   m_Layer: 5
   m_Name: Armored Car Squad
   m_TagString: Untagged
@@ -1620,6 +1621,23 @@ RectTransform:
   m_AnchoredPosition: {x: -0, y: -9}
   m_SizeDelta: {x: 84.11919, y: 120.81441}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &4070963399651473811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7772576170088190542}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0729d65c6ec42549bdd27e404eeda1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  SquadronList:
+  - {fileID: 8669299519961176428}
+  - {fileID: 8590582173467198204}
+  - {fileID: 3819278574329122629}
+  troopsScriptableObject: {fileID: 11400000, guid: 1e39f1237cb127a419a3bdf1d8320ab8, type: 2}
 --- !u!1 &7841685745486327215
 GameObject:
   m_ObjectHideFlags: 0

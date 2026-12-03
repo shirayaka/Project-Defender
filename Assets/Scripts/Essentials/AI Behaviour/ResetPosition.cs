@@ -1,3 +1,4 @@
+using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -10,6 +11,7 @@ public class ResetPosition : MonoBehaviour
     private GameObject batteryPivot;
     private Collider2D bodyCollider;
     private bool initialized;
+    private GameplayHandler gameplayHandler;
     
 
     void Awake()
@@ -24,6 +26,9 @@ public class ResetPosition : MonoBehaviour
         slider = GetComponentInChildren<Slider>(true);
         bodyCollider = GetComponentInChildren<Collider2D>(true);
         Transform pivot = transform.Find("Battery Pivot");
+        GameObject ghandler = GameObject.Find("GameplayHandler");
+        gameplayHandler = ghandler.GetComponent<GameplayHandler>();
+
         if (pivot != null)
             batteryPivot = pivot.gameObject;
         else
@@ -48,10 +53,11 @@ public class ResetPosition : MonoBehaviour
 
         if (batteryPivot != null) batteryPivot.SetActive(true);
         if (bodyCollider != null) bodyCollider.enabled = true;
-        if (slider != null || gameObject.GetComponent<AIPlayer>() != null) slider.value = gameObject.GetComponent<AIPlayer>().healthBar.value;
+        //if (slider != null || gameObject.GetComponent<AIPlayer>() != null) slider.value = gameObject.GetComponent<AIPlayer>().healthBar.value;
+        if (slider != null || gameObject.GetComponent<AIPlayer>() != null) slider.value = gameObject.GetComponent<AIPlayer>().troopsScriptableObject.Health;
         if (gameObject.GetComponent<AIPlayer>() != null) gameObject.GetComponent<AIPlayer>().enabled = false;
     }
-    public void RestartPositionTroops()
+    /*public void RestartPositionTroops()
     {
         Init();
         transform.SetPositionAndRotation(startPosition, startRotation);
@@ -60,5 +66,17 @@ public class ResetPosition : MonoBehaviour
         if (bodyCollider != null) bodyCollider.enabled = true;
         if (slider != null || gameObject.GetComponent<AIPlayer>() != null) slider.value = gameObject.GetComponent<AIPlayer>().troopsScriptableObject.Health;
         if (gameObject.GetComponent<AIPlayer>() != null) gameObject.GetComponent<AIPlayer>().enabled = false;
+    }*/
+    /*public void RemoveTroopsOnDeath()
+    {
+        StartCoroutine(death());
     }
+    IEnumerator death()
+    {
+        Destroy(gameObject.GetComponent<AIPlayer>());
+        yield return new WaitForSeconds(0.5f);
+        gameplayHandler.RefreshPlots();
+        yield return new WaitForSeconds(0.5f);
+        Destroy(transform.parent.gameObject);
+    }*/
 }

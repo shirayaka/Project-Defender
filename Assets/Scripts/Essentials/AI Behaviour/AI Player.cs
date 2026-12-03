@@ -21,7 +21,7 @@ public class AIPlayer : MonoBehaviour
     [SerializeField] private float separationStrength = 2f;
     private Transform bulletContainer;
     //private Transform instantiatePosition;
-    //private bool troopsState = true;
+    public bool troopsState = true;
 
     Transform target;
     float retargetTimer;
@@ -175,10 +175,11 @@ public class AIPlayer : MonoBehaviour
     }
     IEnumerator Death()
     {
-        state = State.Idle;
+        troopsState = false;
+        //state = State.Idle;
         rb.linearVelocity = Vector2.zero;
         rb.angularVelocity = 0f;
-        rb.bodyType = RigidbodyType2D.Static;
+        //rb.bodyType = RigidbodyType2D.Static;
         turret.gameObject.SetActive(false);
         gameObject.GetComponentInChildren<Collider2D>().enabled = false;
         gameObject.GetComponent<AIPlayer>().enabled = false;

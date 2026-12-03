@@ -15,7 +15,10 @@ public class GameplayHandler : MonoBehaviour
     //[SerializeField] private TextMeshProUGUI textCompletedPhase;
     private int currentPhase = 1;
     [SerializeField] private PlayerManager playerManager;
+    [SerializeField] private GameObject UIFailed;
+    [SerializeField] private GameObject UISuccess;
     private int currentGold = 0;
+    private bool allTroopsOffTriggered = false;
 
     void Start()
     {
@@ -25,7 +28,70 @@ public class GameplayHandler : MonoBehaviour
             RefreshPlots();
 
     }
+    void Update()
+    {
+        if (allTroopsOffTriggered) return;
+        // Troops Player Mati
+        if (AreAllTroopsStateFalse())
+        {
+            allTroopsOffTriggered = true;
+            OnAllTroopsOff();
+        }
+        // Wave Enemy Mati
+        if (AreAllEnemyStateFalse())
+        {
+            allTroopsOffTriggered = true;
+            OnAllEnemyOff();
+        }
+    }
+    bool AreAllTroopsStateFalse()
+    {
+        bool foundAny = false;
 
+        foreach (GameObject plot in PlotList)
+        {
+            if (plot == null) continue;
+
+            AIPlayer[] players = plot.GetComponentsInChildren<AIPlayer>(true);
+
+            foreach (AIPlayer ai in players)
+            {
+                foundAny = true;
+
+                if (ai.troopsState)
+                    return false;
+            }
+        }
+        return foundAny;
+    }
+    bool AreAllEnemyStateFalse()
+    {
+        if (waveEnemies.Count == 0 || waveEnemies[0] == null) return false;
+
+        bool foundAny = false;
+
+        AIPlayer[] players = waveEnemies[0].GetComponentsInChildren<AIPlayer>(true);
+        Debug.Log(waveEnemies[0].name + " | jumlah AIPlayer: " + players.Length);
+
+        foreach (AIPlayer ai in players)
+        {
+            foundAny = true;
+            Debug.Log("  " + ai.name + " troopsState = " + ai.troopsState);
+
+            if (ai.troopsState)
+                return false;
+        }
+        return foundAny;
+    }
+
+    void OnAllTroopsOff()
+    {
+        UIFailed.SetActive(true);
+    }
+    void OnAllEnemyOff()
+    {
+        UISuccess.SetActive(true);
+    }
     public void RefreshPlots()
     {
         PlotList.Clear();
@@ -82,8 +148,9 @@ public class GameplayHandler : MonoBehaviour
             }
         }
     }
-    public void DelteWave()
+    public void DeleteWave()
     {
+        allTroopsOffTriggered = false;
         if (waveEnemies.Count == 0) return;
 
         GameObject finished = waveEnemies[0];
@@ -96,21 +163,24 @@ public class GameplayHandler : MonoBehaviour
 
         foreach (ResetPosition rp in resetPositions)
         {
-            if (rp != null)
-                rp.ResetPositionTroops();
+            if (rp == null) continue;
+
+            rp.ResetPositionTroops();
+
+            SquadBehaviour squad = rp.transform.parent.GetComponent<SquadBehaviour>();
+            if (squad != null)
+                squad.SquadCheck();
         }
     }
     public void RestartPhase()
     {
+        allTroopsOffTriggered = false;
         foreach (ResetPosition rp in resetPositions)
         {
             if (rp != null)
-                rp.RestartPositionTroops();
+                rp.ResetPositionTroops();
         }
         playerManager.PlayerGold = currentGold;
     }
-    public void RemoveTroopsOnDeath()
-    {
-        
-    }
+    
 }
